@@ -1,6 +1,7 @@
 ---
 title: "La inteligencia de predecir la siguiente palabra"
 date: 2026-11-26
+draft: true
 math: true
 tags:
   - "LLMs"

@@ -1,6 +1,7 @@
 ---
 title: "The intelligence of predicting the next word"
 date: 2026-11-26
+draft: true
 math: true
 tags:
   - "LLMs"
