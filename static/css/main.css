@@ -106,6 +106,51 @@ h2 {
 
 p { margin: 0 0 12px 0; }
 
+.illustrated-article {
+  max-width: 728px;
+  margin-inline: auto;
+}
+
+.illustrated-article > h1 {
+  font-size: clamp(34px, 4.5vw, 52px);
+  line-height: 1.1;
+}
+
+.illustrated-article h2 {
+  margin-block: 1.6em 0.6em;
+  font-size: clamp(24px, 3vw, 30px);
+  font-weight: 700;
+}
+
+.illustrated-article figure {
+  width: calc(100% - 24px);
+  max-width: 650px;
+  margin: 1.5rem auto;
+  text-align: center;
+}
+
+.illustrated-article figure img {
+  display: block;
+  margin-inline: auto;
+}
+
+.illustrated-article figure.portrait img {
+  width: clamp(195px, 50%, 326px);
+}
+
+.illustrated-article figcaption {
+  max-width: 34rem;
+  margin: 0.55rem auto 0;
+  color: var(--muted);
+  font-size: 0.875rem;
+  font-style: italic;
+  line-height: 1.45;
+}
+
+.illustrated-article figcaption p {
+  margin: 0;
+}
+
 article div.highlight,
 article pre {
   margin: 1.25rem 0;
