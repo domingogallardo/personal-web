@@ -168,6 +168,7 @@ fi
 
 RUN_ARGS=(
   -d
+  --restart unless-stopped
   -p "${HOST_PORT}:80"
   -v "$REMOTE_PATH/dynamic-data:/data:rw"
   --name "$CONTAINER_NAME"
