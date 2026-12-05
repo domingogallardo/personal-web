@@ -2,6 +2,10 @@
 title: "La vuelta del ordenador personal"
 date: 2026-12-05
 draft: false
+tags:
+  - "LLMs"
+  - "newsletter"
+  - "educación"
 params:
   illustrated_article: true
 ---

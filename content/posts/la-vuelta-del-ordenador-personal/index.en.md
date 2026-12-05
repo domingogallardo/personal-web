@@ -2,6 +2,10 @@
 title: "The return of the personal computer"
 date: 2026-12-05
 draft: false
+tags:
+  - "LLMs"
+  - "newsletter"
+  - "education"
 params:
   illustrated_article: true
 ---
