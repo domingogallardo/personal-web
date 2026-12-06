@@ -4,6 +4,7 @@ date: 2025-04-27
 draft: false
 tags:
   - "programming"
+  - "education"
 ---
 
 > Third older post recovered, originally published in July 2022.

@@ -4,6 +4,7 @@ date: 2024-04-16
 draft: false
 tags:
   - "newsletter"
+  - "education"
 ---
 <p>👋👋 Hi, I'm Domingo!</p>
 

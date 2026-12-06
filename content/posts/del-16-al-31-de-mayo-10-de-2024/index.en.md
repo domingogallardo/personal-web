@@ -4,6 +4,7 @@ date: 2024-06-07
 draft: false
 tags:
   - "newsletter"
+  - "education"
 ---
 
 After the previous special issue, this Friday it is time to review what happened in the last fortnight, from May 16 to 31.

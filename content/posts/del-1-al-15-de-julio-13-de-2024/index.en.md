@@ -4,6 +4,7 @@ date: 2024-07-26
 draft: false
 tags:
   - "newsletter"
+  - "education"
 ---
 <p>This fortnight's issue arrives a little late, and without too many news items. I have changed the section title from <strong>News</strong> to <strong>On the radar</strong>, so I can include comments on podcasts or articles that are not specifically news, but were published during the fortnight.</p>
 

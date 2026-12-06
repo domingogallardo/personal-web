@@ -4,6 +4,7 @@ date: 2025-04-27
 draft: false
 tags:
   - "programación"
+  - "educación"
 ---
 
 > Rescato un post antiguo, que publiqué hace tres años, en julio de 2022. He añadido otros dos, [la segunda parte de este](/posts/result-builders-en-swift-2/) y la explicación de [cómo se pueden definir arrays con distintos tipos de datos en Swift](/posts/arrays-con-distintos-tipos-de-datos-en-swift/).

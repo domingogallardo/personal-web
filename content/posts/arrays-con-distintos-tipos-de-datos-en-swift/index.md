@@ -4,6 +4,7 @@ date: 2025-04-27
 draft: false
 tags:
   - "programación"
+  - "educación"
 ---
 
 > Tercer post antiguo recuperado, de julio de 2022.

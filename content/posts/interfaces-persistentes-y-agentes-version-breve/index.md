@@ -7,6 +7,7 @@ tags:
   - "LLMs"
   - "agentes"
   - "interfaces"
+  - "educación"
 ---
 
 La última tarea que he añadido a mi lista de pendientes la he dictado usando el modo de voz de ChatGPT. He explicado lo que quería recordar y el asistente la ha guardado mediante un conector. Después he abierto mi aplicación de tareas y estaba allí.

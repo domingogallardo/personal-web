@@ -4,6 +4,7 @@ date: 2024-07-26
 draft: false
 tags:
   - "newsletter"
+  - "educación"
 ---
 <p>Esta quincena llegamos con algo de retraso, y sin demasiadas noticias. He cambiado el título de sección “<strong>Noticias</strong>” a “<strong>En el radar</strong>”, para poder incluir comentarios de podcasts o artículos que no son específicamente noticias, pero que sí han sido publicados durante la quincena. </p>
 

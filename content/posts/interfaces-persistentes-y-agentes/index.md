@@ -7,6 +7,7 @@ tags:
   - "LLMs"
   - "agentes"
   - "interfaces"
+  - "educación"
 ---
 
 Cada vez uso más ChatGPT para introducir información en pequeñas aplicaciones que he creado para mi uso personal. Son herramientas bastante sencillas: una lista de tareas pendientes, un catálogo de series, una biblioteca de lecturas. Buena parte de sus datos y de los programas que los gestionan está en mi Mac. Para acceder a las webs privadas desde el móvil uso Tailscale, y para realizar determinadas operaciones desde ChatGPT he conectado herramientas propias mediante MCP.

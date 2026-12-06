@@ -4,6 +4,7 @@ date: 2024-06-07
 draft: false
 tags:
   - "newsletter"
+  - "educación"
 ---
 <p>Después del pasado número especial, este viernes nos toca repasar lo sucedido en la quincena pasada, del 16 al 31 de mayo.</p>
 

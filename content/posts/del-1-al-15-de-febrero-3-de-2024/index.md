@@ -5,6 +5,7 @@ draft: false
 tags:
   - "newsletter"
   - "LLMs"
+  - "educación"
 ---
 <p>👋👋 ¡Hola, soy Domingo!</p>
 
