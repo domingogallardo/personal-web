@@ -34,8 +34,10 @@
   <link rel="{{ .Rel }}" type="{{ .MediaType.Type }}" title="{{ printf "%s · RSS" site.Title }}" href="{{ .Permalink }}">
     {{ end }}
   {{ end }}
-  <link rel="stylesheet" href="{{ "css/typography.css" | relURL }}{{ if hugo.IsServer }}?v={{ now.Unix }}{{ end }}">
-  <link rel="stylesheet" href="{{ "css/main.css" | relURL }}{{ if hugo.IsServer }}?v={{ now.Unix }}{{ end }}">
+  {{ range slice "css/typography.css" "css/main.css" }}
+  {{ $version := readFile (printf "static/%s" .) | sha256 | strings.Truncate 16 "" }}
+  <link rel="stylesheet" href="{{ . | relURL }}?v={{ $version }}">
+  {{ end }}
   {{- if .Param "math" }}
   <link rel="stylesheet" href="{{ "vendor/katex-0.16.22/katex.min.css" | relURL }}">
   {{- end }}
