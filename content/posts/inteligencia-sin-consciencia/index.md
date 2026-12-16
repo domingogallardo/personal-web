@@ -7,7 +7,6 @@ tags:
   - "LLMs"
 params:
   illustrated_article: true
-  compact_paragraphs: true
 ---
 
 *Qué significa que un modelo de lenguaje razone y por qué no necesitamos llegar a la IA fuerte.*

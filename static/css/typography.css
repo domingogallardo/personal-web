@@ -23,6 +23,6 @@ body {
 
 p { margin: 0 0 1.5em; }
 
-.compact-paragraphs > p { margin-bottom: 0.9em; }
-.compact-paragraphs > p:has(+ ul) { margin-bottom: 0.35em; }
-.compact-paragraphs > ul { margin-block: 0 0.9em; }
+.post-content p { margin-bottom: 0.9em; }
+.post-content > p:has(+ ul) { margin-bottom: 0.35em; }
+.post-content > ul { margin-block: 0 0.9em; }

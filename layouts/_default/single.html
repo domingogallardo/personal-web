@@ -2,7 +2,7 @@
 <article{{ if .Params.illustrated_article }} class="illustrated-article"{{ end }}>
   <h1>{{ .Title }}</h1>
   <p class="meta">{{ .Date.Format "2006-01-02" }}</p>
-  <div{{ if .Params.compact_paragraphs }} class="compact-paragraphs"{{ end }}>
+  <div{{ if eq .Section "posts" }} class="post-content"{{ end }}>
     {{ .Content }}
   </div>
 </article>
