@@ -5,9 +5,13 @@ draft: false
 description: "Qué significa que un modelo de lenguaje razone y por qué no necesitamos llegar a la IA fuerte."
 tags:
   - "LLMs"
+params:
+  illustrated_article: true
 ---
 
 *Qué significa que un modelo de lenguaje razone y por qué no necesitamos llegar a la IA fuerte.*
+
+{{< figure src="/posts/inteligencia-sin-consciencia/escaleras-imposibles-inteligencia-sin-consciencia.webp" alt="Grabado de escaleras imposibles y arcos de piedra en torno a un hueco oscuro" width="700" >}}
 
 En una reciente discusión sobre inteligencia artificial, mi amigo Alfonso me reprochaba que aceptara que los LLMs razonan y, sin embargo, fuera tan escéptico respecto a las predicciones de quienes anuncian que estas inteligencias terminarán desarrollando una tendencia a acumular poder y escaparán al control humano.
 
