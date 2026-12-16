@@ -89,9 +89,9 @@ Creo que estamos asistiendo precisamente al nacimiento de esa nueva ciencia.
 
 ## No necesitamos la IA fuerte
 
-En nuestra conversación, Alfonso me decía que él aspiraba a que llegáramos a la IA fuerte, mientras que yo me conformaba con la débil.
+En nuestra conversación, Alfonso me aclaró que no pretende que lleguemos a la IA fuerte, sino que reservaría el término «inteligencia artificial» para las máquinas que la alcanzasen.
 
-Pero no creo que sea una cuestión de conformarse.
+Para mí, reconocer formas de inteligencia sin consciencia no supone rebajar el listón.
 
 Lo que me parece extraordinario es que podamos construir sistemas de inteligencia artificial capaces de realizar actividades intelectuales cada vez más complejas sin necesidad de dotarlos de consciencia, sentimientos o motivaciones propias.
 
@@ -100,6 +100,16 @@ Podemos imaginar un sistema capaz de demostrar la hipótesis de Riemann sin expe
 ¿Sería menos interesante matemáticamente su resultado?
 
 Creo que no deberíamos considerar la IA débil como una etapa previa que necesariamente tenemos que superar. Podemos aspirar a construir herramientas de inteligencia extraordinaria sin intentar reproducir en ellas la totalidad de la mente humana.
+
+## Una discrepancia filosófica más profunda
+
+Al continuar la conversación con Alfonso empecé a pensar que nuestro desacuerdo quizá tenía raíces más profundas. Quizá él piensa que es posible construir un algoritmo del que termine emergiendo la consciencia. No lo ha manifestado explícitamente en nuestra conversación, pero me pareció una posible explicación de nuestras diferentes posiciones. Yo no comparto esa idea. Mi posición, que ya he comentado en otros artículos, es que la experiencia subjetiva (la conciencia T1) no es un fenómeno que podamos explicar simplemente en términos algorítmicos. Y, en cualquier caso, no veo ninguna razón para pensar que mejorar las capacidades de razonamiento de los LLMs vaya a producir por sí solo consciencia, sentimientos o voluntad propia.
+
+Quizá esta misma concepción de la inteligencia, en la que se contempla la posibilidad de que de un algoritmo emerja una mente dotada de consciencia y voluntad propias, subyace también al pensamiento de muchos de los que defienden visiones apocalípticas de la IA. Es una hipótesis que me parece interesante explorar. En su reciente [carta abierta a Scott Alexander](https://quillette.com/2026/09/26/an-open-letter-to-scott-alexander-steven-pinker-ai-alignment-safety/), Steven Pinker cita un artículo del informático Cal Newport, [How Scared Should We Be of A.I. Right Now?](https://www.nytimes.com/2026/09/05/opinion/ai-silicon-valley.html) (The New York Times, septiembre de 2026), que reconstruye la historia del movimiento racionalista en torno a Eliezer Yudkowsky y su relación con el extropianismo y las empresas actuales de IA. Newport describe cómo una visión inicialmente utópica de la superinteligencia dio paso al temor a que no pudiéramos controlarla. Quizá podamos interpretar ambas visiones como expresiones de una misma expectativa, de resonancias casi religiosas: la aparición de una entidad de capacidades casi divinas que podría salvarnos o destruirnos. Timnit Gebru y Émile P. Torres analizan también la utopía y el apocalipsis como dos caras de una misma visión de la AGI en [The TESCREAL bundle](https://doi.org/10.5210/fm.v29i4.13636).
+
+Esta hipótesis no implica que todos los que temen la extinción humana por la IA presupongan la aparición de consciencia artificial. Otra posibilidad, defendida por Yudkowsky en [un artículo publicado en TIME en 2023](https://time.com/6266923/ai-eliezer-yudkowsky-open-letter-not-enough/), es que una IA no necesitaría ser consciente para constituir una amenaza existencial: bastaría con que fuese un sistema de gran capacidad intelectual que persiguiera persistentemente objetivos incompatibles con nuestra supervivencia. En ese caso, el desacuerdo ya no se refiere exclusivamente a la posibilidad de la IA fuerte, sino a cómo aparece y se mantiene esa clase de comportamiento en un sistema computacional.
+
+En este punto me siento mucho más cerca de François Chollet y Melanie Mitchell. En [su conversación con Sean Carroll de 2024](https://www.preposterousuniverse.com/podcast/2024/06/24/280-francois-chollet-on-deep-learning-and-the-meaning-of-intelligence/), Chollet distingue expresamente la inteligencia de la capacidad de fijarse objetivos y actuar autónomamente. Y Mitchell, en [Misleading Metaphors, Real Risks](https://aiguide.substack.com/p/misleading-metaphors-and-real-risks), defiende que podemos decidir qué tipo de IA queremos construir, en lugar de dar por inevitable la aparición de agentes autónomos. Me parece mucho más interesante este enfoque: estudiar por separado las distintas capacidades que atribuimos a la mente humana, en lugar de presuponer que todas ellas aparecerán juntas al construir máquinas cada vez más inteligentes.
 
 ## Razonar no implica querer
 
@@ -111,7 +121,7 @@ Entiendo el argumento. Para un agente que persigue persistentemente un objetivo,
 
 Pero una cosa es que podamos diseñar sistemas en los que aparezcan esas dinámicas y otra muy distinta que sean una consecuencia inevitable del aumento de las capacidades de razonamiento.
 
-¿Cómo se generan y mantienen esos objetivos? ¿En qué condiciones se desarrolla una tendencia a adquirir poder? ¿Qué capacidad de actuación tendrían estos sistemas en el mundo físico? ¿Cómo podrían coordinarse o eludir los mecanismos de supervisión?
+Me gustaría que quienes defienden esa hipótesis explicaran el mecanismo. Partamos de un LLM razonador, entrenado para formular hipótesis, explorar alternativas y encontrar soluciones a los problemas que le planteamos. ¿Mediante qué procedimiento computacional llegaría ese sistema a generar de forma autónoma y sostenida un curso de razonamiento que condujera a la extinción de la humanidad, aunque esta no fuera su finalidad explícita? ¿De dónde surgirían los objetivos que orientarían ese razonamiento? ¿Qué papel desempeñarían el entrenamiento, la arquitectura del sistema y su capacidad efectiva de actuar sobre el mundo? No basta con imaginar un agente que ya posee esas características: lo que hay que explicar es cómo y en qué condiciones llegaría a adquirirlas, y qué evidencias tenemos de que ese proceso pueda producirse.
 
 Me interesan las respuestas técnicas a estas preguntas, no las analogías con el comportamiento humano.
 
