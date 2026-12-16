@@ -7,6 +7,7 @@ tags:
   - "LLMs"
 params:
   illustrated_article: true
+  compact_paragraphs: true
 ---
 
 *Qué significa que un modelo de lenguaje razone y por qué no necesitamos llegar a la IA fuerte.*
@@ -70,9 +71,7 @@ Ya comenté esta cuestión en [Hofstadter, Penrose y el «sentimiento de concien
 En esos artículos propuse distinguir tres fenómenos:
 
 - T1: la experiencia subjetiva, aquello que sentimos al percibir el mundo.
-
 - T2: las capacidades de representación, abstracción y procesamiento lingüístico que encontramos en los LLMs.
-
 - T3: el acoplamiento entre ambos fenómenos que se produce en nuestra mente.
 
 Lo fascinante de los modelos de lenguaje es que nos permiten estudiar de forma aislada las capacidades T2, que hasta hace poco solo conocíamos asociadas a nuestra experiencia consciente.
